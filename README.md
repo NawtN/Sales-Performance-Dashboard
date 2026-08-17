@@ -68,7 +68,7 @@ Row-level sales values and overall aggregations were calculated using DAX (Data 
 ## 🚀 How to Open and Use the Report
 1. Download and install Power BI Desktop.
 2. Clone this repository or download the .pbix file.
-3. Open Sales_Performance_Dashboard.pbix in Power BI Desktop to interact with the visualizations and filters.
+3. Open Sales.pbix in Power BI Desktop to interact with the visualizations and filters.
 
 ---
 
